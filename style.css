@@ -1,0 +1,175 @@
+:root {
+    --panel: #161922; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0d13;
+    color: #ffffff;
+    font-family: 'Orbitron', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#outer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 0;
+}
+
+#arena {
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.2), 0 0 50px rgba(0, 212, 255, 0.1),
+        0 20px 70px rgba(0, 0, 0, 0.8);
+}
+
+.stat-panel {
+    width: 130px;
+    flex-shrink: 0;
+    padding: 16px 10px 12px;
+    background: var(--panel);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+#stat-left {
+    border-radius: 16px 0 0 16px;
+    border-right: none;
+}
+
+#stat-right {
+    border-radius: 0 16px 16px 0;
+    border-left: none;
+}
+
+.stat-name {
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 6px;
+    text-align: center;
+    width: 100%;
+}
+
+.stat-score {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+.stat-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 4px 0;
+}
+
+.stat-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #8a99ad;
+}
+
+.stat-footer {
+    font-size: 9px;
+    color: #4e5d73;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(11, 13, 19, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    z-index: 10;
+}
+
+.go-inner {
+    text-align: center;
+}
+
+.go-face {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.go-who {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00d4ff;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.go-wins {
+    font-size: 11px;
+    color: #61758f;
+    margin: 5px 0 15px 0;
+    letter-spacing: 1px;
+}
+
+.go-final {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-style {
+    background: #00d4ff;
+    color: #0b0d13;
+    border: none;
+    padding: 10px 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin: 5px;
+}
+
+.btn-style:hover {
+    background: #ffffff;
+    box-shadow: 0 0 15px #00d4ff;
+}
+
+.btn-extreme {
+    background: #ff0055;
+    color: #ffffff;
+}
+
+.btn-extreme:hover {
+    box-shadow: 0 0 15px #ff0055;
+}
+
+.diff-buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
